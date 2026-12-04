@@ -1,0 +1,493 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f7f3ea;
+    font-family: 'Lora', serif;
+    color: #2c3e50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+.invitation-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 800px;
+    padding: 40px 30px 50px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    border: 1px solid #e8dfcf;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Top Floral Border */
+.top-border {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 55px;
+    background-size: contain;
+    background-repeat: repeat-x;
+    background-position: top;
+    mask-image: linear-gradient(to bottom, #000 70%, transparent);
+    -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+    border-bottom: 2px solid #1a1a2e;
+}
+
+.top-border::before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: -10%;
+    right: -10%;
+    bottom: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 0 Q10 0 10 10 Q10 20 20 20 Q30 20 30 10 Q30 0 20 0 Z M5 15 Q15 5 25 15 M15 25 Q25 35 35 25 M25 5 Q35 15 35 25 M5 25 Q15 35 25 25 M20 10 L20 30 M10 20 L30 20' fill='none' stroke='%231a1a2e' stroke-width='1.5'/%3E%3C/svg%3E");
+    opacity: 0.85;
+}
+
+/* Header - Parents */
+.header-section {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.parents {
+    font-family: 'Great Vibes', cursive;
+    font-size: 42px;
+    color: #b89b5e;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.invite-text {
+    font-size: 17px;
+    color: #4a5568;
+    font-style: italic;
+    margin-bottom: 6px;
+}
+
+.occasion {
+    font-size: 17px;
+    color: #4a5568;
+    font-style: italic;
+}
+
+/* Couple Section */
+.couple-section {
+    text-align: center;
+    position: relative;
+    margin: 30px 0;
+}
+
+.date-badge {
+    position: absolute;
+    top: -55px;
+    left: 20px;
+    width: 115px;
+    height: 115px;
+    border: 2px solid #2c3e50;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    padding: 10px;
+    text-align: center;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    z-index: 2;
+}
+
+.heart-icon {
+    font-size: 24px;
+    color: #b89b5e;
+    margin-bottom: 4px;
+}
+
+.day {
+    font-family: 'Great Vibes', cursive;
+    font-size: 40px;
+    color: #b89b5e;
+    display: block;
+}
+
+.date-note {
+    font-size: 12px;
+    color: #2c3e50;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.names {
+    position: relative;
+    z-index: 1;
+}
+
+.bride,
+.groom {
+    font-family: 'Great Vibes', cursive;
+    font-size: 44px;
+    color: #c5a059;
+    margin: 6px 0;
+}
+
+.bride-father,
+.groom-father {
+    font-size: 17px;
+    color: #2c3e50;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.with {
+    font-size: 24px;
+    color: #2c3e50;
+    font-weight: 700;
+    margin: 14px 0;
+    letter-spacing: 1px;
+}
+
+.wedding-label {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 26px;
+    color: #2c3e50;
+    background: #fff;
+    padding: 0 10px;
+    transform: rotate(-8deg);
+    z-index: 2;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Date Section */
+.date-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+    position: relative;
+}
+
+.date-box,
+.date-month {
+    font-size: 22px;
+    color: #2c3e50;
+    font-weight: 600;
+    border: 1.5px solid #2c3e50;
+    border-top: none;
+    border-bottom: none;
+    padding: 8px 20px;
+    min-width: 130px;
+    text-align: center;
+    position: relative;
+}
+
+.date-day {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    color: #c5a059;
+    margin: 0 12px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Venue Icon */
+.venue-icon {
+    font-size: 70px;
+    color: #c5a059;
+    text-align: center;
+    margin: 30px 0 20px;
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.15));
+}
+
+/* Venue Section */
+.venue-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.at-label {
+    font-size: 22px;
+    color: #2c3e50;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: inline-block;
+}
+
+.venue-name {
+    font-family: 'Great Vibes', cursive;
+    font-size: 46px;
+    color: #c5a059;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.venue-address {
+    font-size: 18px;
+    color: #2c3e50;
+    font-weight: 600;
+    max-width: 85%;
+    margin: 0 auto;
+}
+
+/* Events / Timings */
+.events-section {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.event {
+    text-align: center;
+    min-width: 150px;
+    padding: 15px 10px;
+    border: 1px solid #b89b5e;
+    border-radius: 8px;
+    background: #fffcf5;
+    box-shadow: 0 3px 10px rgba(184, 155, 94, 0.15);
+}
+
+.event-icon {
+    font-size: 36px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.event-title {
+    font-size: 14px;
+    color: #2c3e50;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.event-time {
+    font-family: 'Great Vibes', cursive;
+    font-size: 20px;
+    color: #b89b5e;
+    font-weight: 600;
+}
+
+/* Welcome Section */
+.welcome-section {
+    text-align: left;
+    margin: 30px 0 10px;
+    padding-left: 20px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 20px;
+    color: #b89b5e;
+}
+
+/* Contact Section */
+.contact-section {
+    text-align: right;
+    margin-top: 10px;
+    padding-right: 20px;
+}
+
+.contact-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 22px;
+    color: #b89b5e;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.contact-list {
+    font-size: 16px;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.contact-item {
+    margin-bottom: 6px;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .invitation-card {
+        padding: 25px 18px 35px;
+    }
+
+    .parents {
+        font-size: 34px;
+    }
+
+    .bride,
+    .groom {
+        font-size: 34px;
+    }
+
+    .date-badge {
+        width: 95px;
+        height: 95px;
+        top: -45px;
+        left: 10px;
+        padding: 6px;
+    }
+
+    .day {
+        font-size: 30px;
+    }
+
+    .date-note {
+        font-size: 10px;
+    }
+
+    .wedding-label {
+        font-size: 20px;
+        right: 8px;
+    }
+
+    .venue-name {
+        font-size: 36px;
+    }
+
+    .venue-address {
+        font-size: 15px;
+        max-width: 100%;
+    }
+
+    .date-box,
+    .date-month {
+        font-size: 17px;
+        padding: 6px 12px;
+        min-width: 100px;
+    }
+
+    .date-day {
+        font-size: 42px;
+    }
+
+    .events-section {
+        gap: 10px;
+    }
+
+    .event {
+        min-width: 120px;
+        padding: 10px 6px;
+    }
+
+    .event-icon {
+        font-size: 28px;
+    }
+
+    .event-title {
+        font-size: 12px;
+    }
+
+    .event-time {
+        font-size: 17px;
+    }
+
+    .welcome-section,
+    .contact-section {
+        text-align: center;
+        padding: 0;
+        margin-top: 20px;
+    }
+
+    .contact-list {
+        text-align: center;
+    }
+}
+
+@media (max-width: 420px) {
+    .parents {
+        font-size: 28px;
+    }
+    .bride,
+    .groom {
+        font-size: 28px;
+    }
+    .venue-name {
+        font-size: 30px;
+    }
+    .events-section {
+        flex-direction: column;
+        align-items: center;
+    }
+    .event {
+        width: 100%;
+        max-width: 200px;
+    }
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0px); }
+}
+
+@keyframes pulseGlow {
+    0%, 100% { box-shadow: 0 0 0 rgba(184, 155, 94, 0.4); }
+    50% { box-shadow: 0 0 25px rgba(184, 155, 94, 0.6); }
+}
+
+.animate-in {
+    animation: fadeInUp 0.9s ease-out forwards;
+    opacity: 0;
+}
+
+.animate-in.delay-1 { animation-delay: 0.2s; }
+.animate-in.delay-2 { animation-delay: 0.4s; }
+.animate-in.delay-3 { animation-delay: 0.6s; }
+.animate-in.delay-4 { animation-delay: 0.8s; }
+.animate-in.delay-5 { animation-delay: 1.0s; }
+.animate-in.delay-6 { animation-delay: 1.2s; }
+
+.float {
+    animation: float 4s ease-in-out infinite;
+}
+
+.pulse-glow {
+    animation: pulseGlow 3s ease-in-out infinite;
+}
+
+/* Card hover lift */
+.invitation-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.invitation-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 30px 80px rgba(0,0,0,0.22);
+}
+
+/* Contact hover */
+.contact-item {
+    transition: color 0.3s, padding-left 0.3s;
+}
+
+.contact-item:hover {
+    color: #b89b5e;
+    padding-left: 8px;
+    cursor: pointer;
+}
+
+/* Event hover */
+.event {
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.event:hover {
+    transform: scale(1.05);
+    border-color: #c5a059;
+    z-index: 5;
+    position: relative;
+}
